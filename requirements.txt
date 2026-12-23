@@ -1,0 +1,10 @@
+streamlit
+folium
+streamlit-folium
+osmnx
+networkx
+pandas
+pytz
+qrcode
+pillow
+streamlit-js-eval
