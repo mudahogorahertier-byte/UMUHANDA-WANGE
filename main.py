@@ -423,7 +423,7 @@ with col_mid:
 
 with col_right:
     st.subheader(T["qr_title"])
-     qr_url = st.text_input("App URL:", value="https://umuhandawangebynkwayabyte.streamlit.app/")
+    qr_url = st.text_input("App URL:", value="https://umuhandawangebynkwayabyte.streamlit.app/")
 
     qr_img = qrcode.make(qr_url)
     buf = io.BytesIO()
