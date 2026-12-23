@@ -8,3 +8,5 @@ pytz
 qrcode
 pillow
 streamlit-js-eval
+scikit-learn
+scipy
